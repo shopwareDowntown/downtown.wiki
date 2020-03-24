@@ -30,17 +30,17 @@ Der Portal Core stellt das Portal selbst dar und ist in ein Shopware-Plugin und 
 - Login in den Mini-Admin als Händler
   - Definition des eigenen Profils inkl. Kontaktmöglichkeiten
   - Definition von Produkten und Dienstleistungen
-- [Details zum Sub-Projekt Administration](./subProjects/portalAdministration)
+- [Details zum Sub-Projekt Administration](portalAdministration)
 
 #### Front
 - Darstellung aller Organisationen, Händler und Produkte
-- [Details zum Sub-Projekt Front](./subProjects/portalFront)
+- [Details zum Sub-Projekt Front](portalFront)
 
 #### App
 - Login als Händer
 - Möglichkeit schnell und einfach Bilder hochzuladen
-- [Details zum Sub-Projekt App](./subProjects/app)
+- [Details zum Sub-Projekt App](app)
 
 #### Delivery
 - Lieferkette
-- [Details zum Sub-Projekt Delivery](./subProjects/localDelivery)
+- [Details zum Sub-Projekt Delivery](localDelivery)
