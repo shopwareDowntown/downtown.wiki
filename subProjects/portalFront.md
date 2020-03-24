@@ -1,11 +1,18 @@
 # PortalFront
 
+## Zusammenfassung
+Das Frontend des Shops. Alle Händler einer Organisation (bspw. "Händler im Kreis Steinfurt") können hier gefunden werden werden.
+Kunden können den Shop durchstöbern, nach Branchen filtern oder gezielt Händler suchen. 
+
+Es sind unterschiedliche Iterationen vorgesehen - einerseits um ein "MLP" zu definieren, andererseits auch, um unterschiedliche Händler-Zielgruppen anzusprechen. Nicht jeder Händler möchte / kann direkt voll in den E-Commerce einsteigen.
+
 ## Anforderungen
 
 ### Branchenkatalog (Iteration I)	
+In Iteration 1 werden können alle registrierten Händler durchstöbert werden. Diese hinterlegen Kontaktdaten, über die die Händler erreicht werden können. Insofern Produkte hinterlegt sind, können diese betrachtet aber nicht gekauft werden ("Schaufenster").
 
-#### Lifestyle vs Tagesbedarf
-Ich als Kunde kann den Shop durchstöbern und dabei auf Dinge des täglichen Lebens (Essen, Trinken etc) oder Lifestyle-Artikel (Fernseher, Wifi Repeater etc) filtern / einschränken
+#### Lifestyle vs Tagesbedarf werden auf oberster Kategorie-Ebene unterschieden
+Ich als Kunde kann den Shop durchstöbern und dabei auf Dinge des täglichen Lebens (Essen, Trinken etc) oder Lifestyle-Artikel (Fernseher, Wifi Repeater etc) filtern / einschränken. 
 
 #### Branchen	
 Ich als Kunde kann über eine Kategorisierung gezielt alle Einzelhändler in einem bestimmten Branchenbereich anzeigen, bspw. "Gartenbedarf"

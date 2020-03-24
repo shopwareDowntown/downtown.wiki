@@ -1,5 +1,19 @@
 # Mini-Admin
 
+## Zusammenfassung
+Um die Lösung schlank zu halten und Organisationen und Händler nicht zu überfordern, wollen wir einen abgespeckten Mini-Admin bereitstellen, über den Organisationen und Händler arbeiten können.
+
+Organisation:
+- Registrierung
+- ggf. Freischaltung von Händlern
+
+Händler:
+- Registrierung
+- Beschreibung des Geschäfts
+- Einpflegen von Produkten
+
+
+
 ## Anforderungen
 
 ### Onboarding Organisation	
