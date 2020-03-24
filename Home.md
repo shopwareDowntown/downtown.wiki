@@ -26,19 +26,19 @@ Zusätzlich muss natürlich sichergestellt werden, dass alle Komponenten gehoste
 - Login in das Portal als Händler
   - Definition des eigenen Profils inkl. Kontaktmöglichkeiten
   - Definition von Produkten und Dienstleistungen
-- [Details im Wiki](portalAdministration)
+- [Details im Wiki](Händlerportal)
 - [Projekt in Github](https://github.com/shopware/portal/projects/1)
 
 ### Portal für Käufer (Output)
 - Übergeordnete Seite mit allen Organisationen (ggf. mit PLZ-Suche)
 - Darstellen einer Organisation als Sales-Channel
 - Darstellung des Händlerprofils und der Produkte
-- [Details im Wiki](portalFront)
+- [Details im Wiki](Käuferportal)
 - [Projekt in Github](https://github.com/shopware/portal/projects/5)
 
 ### Betrieb
 - Die Platform muss geeignet gehostet und betrieben werden
-- [Details im Wiki](portalOperations)
+- [Details im Wiki](Operations)
 - [Projekt in Github](https://github.com/shopware/portal/projects/8)
 
 # Side-Projects
