@@ -59,12 +59,12 @@ Neben den Hauptprojekten gibt es weitere Side-Projects, die die Lösung beispiel
 - [Details im Wiki](localDelivery)
 - [Projekt in Github](https://github.com/shopware/portal/projects/4)
 
-### Service Bookings
+#### Service Bookings
 - Händler können Service (Beratungen/Webinare) online anbieten
 - [Details im Wiki](serviceBookings)
 - [Projekt in Github](https://github.com/shopware/portal/projects/9)
 
-### Voucher Funding
+#### Voucher Funding
 - Möglichkeit der Bestellung von Gutscheinen bei Händlern
 - Ggf. Möglichkeit der Spende
 - [Details im Wiki](voucherFunding)
