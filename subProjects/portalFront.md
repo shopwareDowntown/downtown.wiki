@@ -2,9 +2,9 @@
 
 ## Anforderungen
 
-### Branchenkatalog (Iteration II)	
+### Branchenkatalog (Iteration I)	
 
-#### Lifestyle vs Tagesbedarf	
+#### Lifestyle vs Tagesbedarf
 Ich als Kunde kann den Shop durchstöbern und dabei auf Dinge des täglichen Lebens (Essen, Trinken etc) oder Lifestyle-Artikel (Fernseher, Wifi Repeater etc) filtern / einschränken
 
 #### Branchen	
@@ -16,7 +16,7 @@ Ich als Kunde über die Kategorisierung zu einer Ansicht eines Händlers in eine
 #### Produkte in der Händler-Ansicht	
 Ich als Kunde kann in der Händleransicht einzelne Produkte des Händlers sehen. Zu den Produkten werden mir relevante Infos wie Preis, Beschreibung, Bild angezeigt (wenn verfügbar)
 
-### Shopping List (Iteration III)	
+### Shopping List (Iteration II)	
 
 #### Produkte sammeln	
 ich als Kunde kann verschiedene Produkte markieren oder in den Warenkorb legen
@@ -26,7 +26,7 @@ ich als Kunde kann die Liste mit meinen Wunsch-Produkten an den Händler übertr
 
 Die Bezahlung findet ausschließlich im Nachgang statt. Die Gestaltung und das Wording im "Checkout" gehen eher in die Richtung "diese Produkte beim Händler anfragen" und nicht Richtung "Zahlungspflichtig bestellen"
 
-### Checkout (Iteration IV)	
+### Checkout (Iteration III)	
 
 #### Checkout	
 Ich als Kunde kann direkt im Shop Produkte kaufen. Bezahlung und Versand werden (wie gewohnt) direkt im Shop abgewickelt.

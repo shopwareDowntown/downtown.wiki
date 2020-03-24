@@ -10,7 +10,7 @@ Ich als Vertreter/in einer Organisation kann mich über ein Formular bei Shopwar
 - Kontakt
 - Standort / PLZ
 
-Anlage	Shopware erzeugt mir dann nach Verifizierung einen SalesChannel (Variante 1b)	
+Shopware erzeugt mir dann nach Verifizierung einen SalesChannel	
 
 #### Händler-Registrierung	
 Ich als Händler kann über ein Formular beitreten und gebe dafür an:
