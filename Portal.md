@@ -15,10 +15,11 @@ Mit dem Portal möchten wir Komunen/Gemeinden/Städte (folglich Organisationen) 
 
 Der Portal Core stellt das Portal selbst dar und ist in ein Shopware-Plugin und eine leichtgewichtige Lösung zur Konfiguration des Content durch die Händler organisiert
 
-#### Portal-Plugin
+#### Platform
 - Ausspielung der Organisationen (Sales-Channels)
 - APIs zur Kommunikation durch den Mini-Admin
-- [Details zum Sub-Projekt Portal-Plugin](platform)
+- [Details im Wiki](platform)
+- [Projekt in Github](https://github.com/shopware/portal/projects/1)
 
 #### Administration
 - Landing Page, auf der sich Organisationen für die Platform bewerben können (ggf. Umsetzbar in Hubspot)
@@ -30,17 +31,21 @@ Der Portal Core stellt das Portal selbst dar und ist in ein Shopware-Plugin und 
 - Login in den Mini-Admin als Händler
   - Definition des eigenen Profils inkl. Kontaktmöglichkeiten
   - Definition von Produkten und Dienstleistungen
-- [Details zum Sub-Projekt Administration](portalAdministration)
+- [Details im Wiki](portalAdministration)
+- [Projekt in Github](https://github.com/shopware/portal/projects/1)
 
 #### Front
 - Darstellung aller Organisationen, Händler und Produkte
-- [Details zum Sub-Projekt Front](portalFront)
+- [Details im Wiki](portalFront)
+- [Projekt in Github](https://github.com/shopware/portal/projects/5)
 
 #### App
 - Login als Händer
 - Möglichkeit schnell und einfach Bilder hochzuladen
-- [Details zum Sub-Projekt App](app)
+- [Details im Wiki](app)
+- [Projekt in Github](https://github.com/shopware/portal/projects/7)
 
 #### Delivery
 - Lieferkette
-- [Details zum Sub-Projekt Delivery](localDelivery)
+- [Details im Wiki](localDelivery)
+- [Projekt in Github](https://github.com/shopware/portal/projects/4)
