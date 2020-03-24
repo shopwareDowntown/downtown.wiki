@@ -43,28 +43,28 @@ Zusätzlich muss natürlich sichergestellt werden, dass alle Komponenten gehoste
 - [Details im Wiki](portalOperations)
 - [Projekt in Github](https://github.com/shopware/portal/projects/8)
 
-### Side-Projects
+# Side-Projects
 
 Neben den Hauptprojekten gibt es weitere Side-Projects, die die Lösung beispielsweise komfortabler machen.
 
-#### App
+## App
 - Eigenständige App für Händler zur schnellen Produkt-Einpflege
 - Login als Händer
 - Neue Produkte anlegen (ggf. inkl. Nutzung der Kamera)
 - [Details im Wiki](app)
 - [Projekt in Github](https://github.com/shopware/portal/projects/7)
 
-#### Delivery
+## Delivery
 - Organisation der Lieferkette
 - [Details im Wiki](localDelivery)
 - [Projekt in Github](https://github.com/shopware/portal/projects/4)
 
-#### Service Bookings
+## Service Bookings
 - Händler können Service (Beratungen/Webinare) online anbieten
 - [Details im Wiki](serviceBookings)
 - [Projekt in Github](https://github.com/shopware/portal/projects/9)
 
-#### Voucher Funding
+## Voucher Funding
 - Möglichkeit der Bestellung von Gutscheinen bei Händlern
 - Ggf. Möglichkeit der Spende
 - [Details im Wiki](voucherFunding)
