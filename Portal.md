@@ -18,7 +18,7 @@ Der Portal Core stellt das Portal selbst dar und ist in ein Shopware-Plugin und 
 #### Portal-Plugin
 - Ausspielung der Organisationen (Sales-Channels)
 - APIs zur Kommunikation durch den Mini-Admin
-- [Details zum Sub-Projekt Portal-Plugin](./subProjects/platform)
+- [Details zum Sub-Projekt Portal-Plugin](platform)
 
 #### Administration
 - Landing Page, auf der sich Organisationen für die Platform bewerben können (ggf. Umsetzbar in Hubspot)
