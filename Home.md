@@ -1,9 +1,7 @@
 # Portal
-
-## Zweck
 Mit dem Portal möchten wir Komunen/Gemeinden/Städte (nachfolgend "Organisationen") und Händler unterstützen. Wir möchten Ihnen eine Möglichkeit bieten, ihre Sichtbareit auch bei geschlossenen Läden zu erhalten und sie mit Käufern zusammen bringen.
 
-### Eckpfeiler des Projekts
+## Eckpfeiler des Projekts
 - Organisationen können sich im Portal über ein Portal anmelden und werden kann von dem Betreiber des Portals (Shopware) angelegt. 
 - Händler können sich selbstständig registrieren und in einer Organisation anmelden
 - Händler können sich einloggen und Produkte/Dienstleistungen wie auch sich selbst beschreiben
@@ -11,14 +9,14 @@ Mit dem Portal möchten wir Komunen/Gemeinden/Städte (nachfolgend "Organisation
 - Das Projekt basiert zum Teil auf Shopware und ist als Shopware6-Plugin realisiert (Fokus: Darstellung für Kunden)
 - Zusätzlich existiert eine leichtgewichtigen Lösung "Mini-Admin" (Fokus: Administration durch Händler)
 
-### Projects
+## Project Overview
 
 Das Projekt selbst besteht aus drei Hauptkomponenten, die mit Shopware geeignet verbunden werden:
 - Im Händler-Portal können sich Händler registrieren und Content einpflegen
 - Im Käufer-Portal wird der Content entsprechend für Käufer dargestellt
 Zusätzlich muss natürlich sichergestellt werden, dass alle Komponenten gehosted werden
 
-#### Portal für Händler (Input)
+### Portal für Händler (Input)
 - Landing Page, auf der sich Organisationen für die Platform bewerben können (ggf. Umsetzbar in Hubspot)
   - Ziel: eMail an Betreiber mit den Daten, sodass dieser die Organisation im Admin des Shops anlegen kann
   - Eine Organisation wird jeweils mit einem SalesChannel in Shopware abgebildet
@@ -31,14 +29,14 @@ Zusätzlich muss natürlich sichergestellt werden, dass alle Komponenten gehoste
 - [Details im Wiki](portalAdministration)
 - [Projekt in Github](https://github.com/shopware/portal/projects/1)
 
-#### Portal für Käufer (Output)
+### Portal für Käufer (Output)
 - Übergeordnete Seite mit allen Organisationen (ggf. mit PLZ-Suche)
 - Darstellen einer Organisation als Sales-Channel
 - Darstellung des Händlerprofils und der Produkte
 - [Details im Wiki](portalFront)
 - [Projekt in Github](https://github.com/shopware/portal/projects/5)
 
-#### Betrieb
+### Betrieb
 - Die Platform muss geeignet gehostet und betrieben werden
 - [Details im Wiki](portalOperations)
 - [Projekt in Github](https://github.com/shopware/portal/projects/8)
