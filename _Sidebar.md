@@ -1,7 +1,7 @@
 Projects:
-- [Händlerportal](portalAdministration)
-- [Käuferportal](portalFront)
-- [Betrieb](portalOperations)
+- [Händlerportal](Händlerportal)
+- [Käuferportal](Käuferportal)
+- [Betrieb](Operations)
 
 Side-Projects:
 - [App](app)
