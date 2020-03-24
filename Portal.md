@@ -18,7 +18,7 @@ Der Portal Core stellt das Portal selbst dar und ist in ein Shopware-Plugin und 
 #### Portal-Plugin
 - Ausspielung der Organisationen (Sales-Channels)
 - APIs zur Kommunikation durch den Mini-Admin
-- [Details zum Sub-Projekt Portal-Plugin](./subProjects/platform.md)
+- [Details zum Sub-Projekt Portal-Plugin](./subProjects/platform)
 
 #### Administration
 - Landing Page, auf der sich Organisationen für die Platform bewerben können (ggf. Umsetzbar in Hubspot)
@@ -30,17 +30,17 @@ Der Portal Core stellt das Portal selbst dar und ist in ein Shopware-Plugin und 
 - Login in den Mini-Admin als Händler
   - Definition des eigenen Profils inkl. Kontaktmöglichkeiten
   - Definition von Produkten und Dienstleistungen
-- [Details zum Sub-Projekt Administration](./subProjects/portalAdministration.md)
+- [Details zum Sub-Projekt Administration](./subProjects/portalAdministration)
 
 #### Front
 - Darstellung aller Organisationen, Händler und Produkte
-- [Details zum Sub-Projekt Front](./subProjects/portalFront.md)
+- [Details zum Sub-Projekt Front](./subProjects/portalFront)
 
 #### App
 - Login als Händer
 - Möglichkeit schnell und einfach Bilder hochzuladen
-- [Details zum Sub-Projekt App](./subProjects/app.md)
+- [Details zum Sub-Projekt App](./subProjects/app)
 
 #### Delivery
 - Lieferkette
-- [Details zum Sub-Projekt Delivery](./subProjects/localDelivery.md)
+- [Details zum Sub-Projekt Delivery](./subProjects/localDelivery)
