@@ -1,1 +1,1 @@
-[Main page](https://github.com/shopware/portal/wiki/Home.md)
+[Main page](https://github.com/shopware/portal/wiki/platform)
