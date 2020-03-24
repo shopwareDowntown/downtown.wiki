@@ -1,1 +1,1 @@
-[Main page](https://github.com/shopware/portal/wiki/platform)
+[Main page](platform)
