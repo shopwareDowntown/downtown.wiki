@@ -1,7 +1,7 @@
-# Mini-Admin
+# Händlerportal
 
 ## Zusammenfassung
-Um die Lösung schlank zu halten und Organisationen und Händler nicht zu überfordern, wollen wir einen abgespeckten Mini-Admin bereitstellen, über den Organisationen und Händler arbeiten können.
+Um die Lösung schlank zu halten und Organisationen und Händler nicht zu überfordern, wollen wir ein abgespecktes Händlerportal bereitstellen, über das Organisationen und Händler arbeiten können.
 
 Organisation:
 - Registrierung

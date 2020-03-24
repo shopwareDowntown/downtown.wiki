@@ -1,4 +1,4 @@
-# PortalFront
+# Käuferportal
 
 ## Zusammenfassung
 Das Frontend des Shops. Alle Händler einer Organisation (bspw. "Händler im Kreis Steinfurt") können hier gefunden werden werden.
