@@ -1,1 +1,1 @@
-[Main page](platform)
+[Main page](subProjects/app)
