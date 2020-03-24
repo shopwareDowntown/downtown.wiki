@@ -1,0 +1,48 @@
+# Mini-Admin
+
+## Anforderungen
+
+### Onboarding Organisation	
+
+#### Registrierung	
+Ich als Vertreter/in einer Organisation kann mich über ein Formular bei Shopware melden.
+- Name
+- Kontakt
+- Standort / PLZ
+
+Anlage	Shopware erzeugt mir dann nach Verifizierung einen SalesChannel (Variante 1b)	
+
+#### Händler-Registrierung	
+Ich als Händler kann über ein Formular beitreten und gebe dafür an:
+- Name des Geschäfts
+- Name Inhaber
+- Telefon
+- E-Mail
+- Passwort
+
+Ich erhalte eine Bestätigungsmail	
+
+#### Geschäft einpflegen	
+Ich als Händler kann über weitere Formulare mein Geschäft beschreiben, bspw.
+
+Was kann man hier kaufen?
+- Bilder
+- Öffnungszeiten
+- Hinweise zum Kauf / zur Lieferung
+- Google Location
+- Versandkosten / Lieferkosten
+
+#### Produkte händisch einpflegen	
+Über weitere Formulare kann ich meine wichtigsten Produkte einpflegen:
+- Name
+- Beschreibung
+- Bild
+- Preis (nur ein Standard-Preis in Euro)
+- Die Formular-Maske erlaubt es mir dabei, direkt mehrere Produkte einzupflegen.
+
+#### Produkte via CSV einpflegen	
+Ich kann eine vorbereitete CSV in einem definierten Format hochladen, um mehrere Produkte auf einen Schlag zu erzeugen	
+
+#### Produkte via App pflegen	
+Siehe [Smartphone App oder PWA zum schnellen Artikel einstellen](/subProjects/app.md)
+

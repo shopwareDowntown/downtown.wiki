@@ -11,13 +11,16 @@ Mit dem Portal möchten wir Komunen/Gemeinden/Städte (folglich Organisationen) 
 - Das Projekt basiert zum Teil auf Shopware und ist als Shopware6-Plugin realisiert (Fokus: Darstellung für Kunden)
 - Zusätzlich existiert eine leichtgewichtigen Lösung "Mini-Admin" (Fokus: Administration durch Händler)
 
-## Struktur des Projekts
-
-### Portal Core
+### Projekte
 
 Der Portal Core stellt das Portal selbst dar und ist in ein Shopware-Plugin und eine leichtgewichtige Lösung zur Konfiguration des Content durch die Händler organisiert
 
-#### "Mini-Admin"
+#### Portal-Plugin
+- Ausspielung der Organisationen (Sales-Channels)
+- APIs zur Kommunikation durch den Mini-Admin
+- [Details zum Sub-Projekt Portal-Plugin](subProjects/platform.md)
+
+#### Administration
 - Landing Page, auf der sich Organisationen für die Platform bewerben können (ggf. Umsetzbar in Hubspot)
   - Ziel: eMail an Betreiber mit den Daten, sodass dieser die Organisation im Admin des Shops anlegen kann
   - Eine Organisation wird jeweils mit einem SalesChannel in Shopware abgebildet
@@ -27,23 +30,17 @@ Der Portal Core stellt das Portal selbst dar und ist in ein Shopware-Plugin und 
 - Login in den Mini-Admin als Händler
   - Definition des eigenen Profils inkl. Kontaktmöglichkeiten
   - Definition von Produkten und Dienstleistungen
-- [Details zum Sub-Projekt Mini-Admin](subProjects/miniAdmin/miniAdmin.md)
+- [Details zum Sub-Projekt Administration](subProjects/administration.md)
 
-#### Portal-Plugin
-- Ausspielung der Organisationen (Sales-Channels)
-- APIs zur Kommunikation durch den Mini-Admin
-- [Details zum Sub-Projekt Portal-Plugin](subProjects/portalPlugin/portalPlugin.md)
+#### Front
+- Darstellung aller Organisationen, Händler und Produkte
+- [Details zum Sub-Projekt Front](subProjects/portalFront.md)
 
-### Sub-Projekte
+#### App
+- Login als Händer
+- Möglichkeit schnell und einfach Bilder hochzuladen
+- [Details zum Sub-Projekt App](subProjects/app.md)
 
-### Lokaler Lieferdienst / Zustellung per Schüler & Freiwillige / Lokale Lieferung für Ältere
-
-### Smartphone App oder PWA zum schnellen Artikel einstellen
-
-- [Details zur App-Idee](/subProjects/app.md)
-
-### Wer liefert Was LP für Gemeinden mit Händlerprofilen
-
-### Ein Kunden Account über mehrere Shops
-
-### Dienstleistungen & Virtuelle Produkte / Buchungssystem für Kostenfreie und Kostenpflichtige Beratungstermine durch lokale Einzelhändler
+#### Delivery
+- Lieferkette
+- [Details zum Sub-Projekt Delivery](subProjects/localDelivery.md)
