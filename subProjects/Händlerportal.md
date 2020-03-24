@@ -21,7 +21,7 @@ Händler:
 #### Registrierung	
 Ich als Vertreter/in einer Organisation kann mich über ein Formular bei Shopware melden.
 - Name
-- Kontakt
+- Kontakt (Name Ansprechpartner, E-Mail, Telefon)
 - Standort / PLZ
 
 Shopware erzeugt mir dann nach Verifizierung einen SalesChannel	
