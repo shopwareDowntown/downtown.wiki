@@ -8,3 +8,6 @@ Side-Projects:
 - [Delivery](localDelivery)
 - [Service bookings](serviceBookings)
 - [Voucher funding](voucherFunding)
+
+Notes:
+- [Day1](Team Discussion Notes)
