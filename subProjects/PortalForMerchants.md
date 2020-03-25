@@ -1,62 +1,65 @@
-# Händlerportal
+# Portal for Merchants
 
-## Zusammenfassung
-Um die Lösung schlank zu halten und Organisationen und Händler nicht zu überfordern, wollen wir ein abgespecktes Händlerportal bereitstellen, über das Organisationen und Händler arbeiten können.
-
-Organisation:
-- Registrierung
-- ggf. Freischaltung von Händlern
-
-Händler:
-- Registrierung
-- Beschreibung des Geschäfts
-- Einpflegen von Produkten
+## Summary
+We want to provide the merchants with a simple and slim solution, so that even merchants who never read about E-Commerce can handle it. Same applies for the local authorities.
+The portal therefore has two main aspects:
 
 
+Local authorities:
+- Registration
+- Activation of merchants
+- Perhaps some styling / configuration of their SalesChannel
 
-## Anforderungen
+Merchants:
+- Registration
+- Description of their store
+- Add products
 
-### Onboarding Organisation	
+## Requirements
 
-#### Registrierung	
-Ich als Vertreter/in einer Organisation kann mich über ein Formular bei Shopware melden.
+### Onboarding of local authorities	
+
+#### Registration
+As a representative of a local authority I want to get in touch with Shopware, so that I can get an own portal.
+For that a simple contact form is used:
 - Name
-- Kontakt (Name Ansprechpartner, E-Mail, Telefon)
-- Standort / PLZ
+- Contact person data (Name, E-Mail, Phone)
+- ZIP Code, City
 
-Shopware erzeugt mir dann nach Verifizierung einen SalesChannel	
+After verification, Shopware will create the portal for the local authority	
 
-#### Händler-Registrierung	
-Ich als Händler kann über ein Formular beitreten und gebe dafür an:
-- Name des Geschäfts
-- Name Inhaber
-- Telefon
+### Onboarding merchants
+As a merchant I want to register to the portal, so I can show customers my store and get in contact with customers.
+For that I need provide the following data:
+- Name of the store
+- Name owner
+- Phone
 - E-Mail
-- Passwort
+- Password
 
-Ich erhalte eine Bestätigungsmail	
+After signing up I'll get a confirmation mail	
 
-#### Geschäft einpflegen	
-Ich als Händler kann über weitere Formulare mein Geschäft beschreiben, bspw.
+#### Descibe store
+As a merchant I want to describe my store, so that customers can find it and get in contact with me.
 
-Was kann man hier kaufen?
-- Bilder
-- Öffnungszeiten
-- Hinweise zum Kauf / zur Lieferung
+- What do I offer?
+- Picture upload
+- Contact times
+- Notes regarding shipping / pick-up
 - Google Location
-- Versandkosten / Lieferkosten
+- Delivery costs
 
-#### Produkte händisch einpflegen	
-Über weitere Formulare kann ich meine wichtigsten Produkte einpflegen:
+#### Products	
+With additional forms I can describe / add my most important poroducts:
 - Name
-- Beschreibung
-- Bild
-- Preis (nur ein Standard-Preis in Euro)
-- Die Formular-Maske erlaubt es mir dabei, direkt mehrere Produkte einzupflegen.
+- Description
+- Images
+- Price (default price only in EUR)
+- Simple interface to create multiple products at once
 
-#### Produkte via CSV einpflegen	
-Ich kann eine vorbereitete CSV in einem definierten Format hochladen, um mehrere Produkte auf einen Schlag zu erzeugen	
+#### CSV
+I as a merchant want to upload a very simple CSV format, in order to create a larger number of products right away.
 
-#### Produkte via App pflegen	
-Siehe [Smartphone App oder PWA zum schnellen Artikel einstellen](/subProjects/app.md)
+#### Products via App
+See [Smartphone App or PWA](/subProjects/app.md)
 
