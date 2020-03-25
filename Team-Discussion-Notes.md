@@ -23,3 +23,16 @@
 * Updating Profile
 * Adding Products -> communicate to other Teams
 
+
+# Second Meeting
+* Double-OptIn for Merchants
+* Cookie-Consent-Tool in the Merchant Application
+* Merchant has to acknowledge to share data with authorizations 
+* Industries/Branches for the Merchants that will be displayed on the Storefront as "Categories" on the first level
+* Starten mit Clarity Design System für die Angular Applikation
+
+## Weitere ToDos
+* Shopware: Jan, Patrick, Soner, Pascal, Sebastian
+* Angular Application: Oliver, 2x Florian, Arnold, Niklas, Carlos, Kevin
+* Design Stuff: Aaron, Denise, Fabian, Annika und Marie
+
