@@ -1,5 +1,9 @@
 # Portal for Merchants
 
+
+**[Team Discussion Notes #1](https://github.com/shopware/portal/wiki/Team-Discussion-Notes)**
+
+
 ## Summary
 We want to provide the merchants with a simple and slim solution, so that even merchants who never read about E-Commerce can handle it. Same applies for the local authorities.
 The portal therefore has two main aspects:
@@ -62,6 +66,3 @@ I as a merchant want to upload a very simple CSV format, in order to create a la
 
 #### Products via App
 See [Smartphone App or PWA](/subProjects/app.md)
-
-[Team Discussion Notes #1](https://github.com/shopware/portal/wiki/Team-Discussion-Notes)
-
