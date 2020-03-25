@@ -1,5 +1,5 @@
 # Portal
-With our portal wie want to support local authorities and merchants. We want to connect merchants with closed stores to their customers. And we want to keep in mind, that not every merchant has a sophisticated digital strategy - or even a homepage.  
+With our portal we want to support local authorities and merchants. We want to connect merchants with closed stores to their customers. And we want to keep in mind, that not every merchant has a sophisticated digital strategy - or even a homepage.  
 
 ## Corner stones of the project
 - Local authorities can register in our portal and get an own sub-portal 
