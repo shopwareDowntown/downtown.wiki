@@ -69,3 +69,4 @@ In addition to the main project there are additional side projects, which will a
 - [Details: Voucher Funding](voucherFunding)
 - [Projekt in Github](https://github.com/shopware/portal/projects/2)
 - [Slack Channel](https://shopware-covid19.slack.com/archives/C010EGJBPQR)
+- [Team Discussion Notes] (Team Discussion Notes)
