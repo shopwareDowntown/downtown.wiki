@@ -28,7 +28,7 @@ As a consumer, I can view a list of all products and services provided by the me
 #### Add items
 As a consumer, I can add items to my shopping cart or save them for later.
 
-### Order item
+#### Order item
 As a consumer, I send an order with a list of selected items to the merchant. The merchant will receive this information through an e-mail for example. What we want to archive in this iteration is not really what we usually call an order - it's more a request and all payment related stuff are handed over to the merchant.
 
 ### Checkout (Iteration III)	
