@@ -1,4 +1,8 @@
-# Lokaler Lieferdienst / Zustellung per Schüler & Freiwillige / Lokale Lieferung für Ältere
+# Delivery
+This should be a solution for handling the supply chain including the possibility to manage self-organized messengers/deliverers. It should also be possible to manually integrate local service providers if needed.
+
+
+# (Translation needed) Lokaler Lieferdienst / Zustellung per Schüler & Freiwillige / Lokale Lieferung für Ältere
 
 Es gibt aktuelle in vielen Orten schon Lieferdienste, die wahrscheinlich ihre Routen zu dem Kunden manuell Planen vielleicht können wir hier per Google Maps eine Erweiterung schaffen die Ihnen ein Optimalen weg Planen um Ihre Ware möglichst effizient auszuliefern....
 
