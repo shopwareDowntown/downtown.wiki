@@ -24,14 +24,14 @@ Another, non-software component would be the hosting
     - Each local authority could be a SalesChannel in Shopware
 - Onboarding of merchants within a local authority
     - Goal: Merchant can login, maintain his/her profile and add products
-- [Details: Portal For Merchants](Portal For Merchants)
+- [Details: Portal For Merchants](PortalForMerchants)
 - [Projekt in Github](https://github.com/shopware/portal/projects/1)
 
 ### Portal for buyers
 - A buyer can browse all offerings within a local authority
 - Each local authority could be implemented using SalesChannel
 - A buyer can see merchant's profiles and products of merchants
-- [Details: Portal for Buyers](Portal for Buyers)
+- [Details: Portal for Buyers](PortalForBuyers)
 - [Projekt in Github](https://github.com/shopware/portal/projects/5)
 
 ### Hosting
