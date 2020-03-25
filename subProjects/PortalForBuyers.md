@@ -25,18 +25,16 @@ As a consumer, I can view a list of all products and services provided by the me
 
 ### Shopping List (Iteration II)	
 
-#### Produkte sammeln	
-ich als Kunde kann verschiedene Produkte markieren oder in den Warenkorb legen
+#### Add items
+As a consumer, I can add items to my shopping cart or save them for later.
 
-### Produkte offline bestellen	
-ich als Kunde kann die Liste mit meinen Wunsch-Produkten an den Händler übertragen. Dies geschieht bspw. via E-Mail.
-
-Die Bezahlung findet ausschließlich im Nachgang statt. Die Gestaltung und das Wording im "Checkout" gehen eher in die Richtung "diese Produkte beim Händler anfragen" und nicht Richtung "Zahlungspflichtig bestellen"
+### Order item
+As a consumer, I send an order with a list of selected items to the merchant. The merchant will receive this information through an e-mail for example. What we want to archive in this iteration is not really what we usually call an order - it's more a request and all payment related stuff is handed over to the merchant.
 
 ### Checkout (Iteration III)	
 
 #### Checkout	
-Ich als Kunde kann direkt im Shop Produkte kaufen. Bezahlung und Versand werden (wie gewohnt) direkt im Shop abgewickelt.
+As a consumer, I can place a real order in a merchants shop. All workflows like payment and shipping are handled by the portal. 
 
 ### Organisation 
 
