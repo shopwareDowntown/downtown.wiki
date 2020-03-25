@@ -10,4 +10,4 @@ Side-Projects:
 - [Voucher funding](voucherFunding)
 
 Notes:
-- [Day1](Team Discussion Notes)
+- [Day1](Team-Discussion-Notes)
