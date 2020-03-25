@@ -1,2 +1,1 @@
-Sicherstellung des Betriebs und der Wartung des Portals. Ggf. Einbeziehung von Hoster (SysEleven)
-
+The goal is to develop an infrastructure on which the portal can be operated and maintained efficiently. In addition to the pure provision, the operational running of the portal set up by Shopware should also be ensured in this first iteration.
