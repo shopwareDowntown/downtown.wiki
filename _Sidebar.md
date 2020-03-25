@@ -1,6 +1,6 @@
 Projects:
-- [Portal for Merchants](Portal for Merchants)
-- [Portal for Buyers](Portal for Buyers)
+- [Portal for Merchants](PortalForMerchants)
+- [Portal for Buyers](PortalForBuyers)
 - [Hosting](Hosting)
 
 Side-Projects:
