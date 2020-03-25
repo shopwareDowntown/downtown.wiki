@@ -1,12 +1,12 @@
-# Käuferportal
+# Portal for Buyers
 
-## Zusammenfassung
-Das Frontend des Shops. Alle Händler einer Organisation (bspw. "Händler im Kreis Steinfurt") können hier gefunden werden werden.
-Kunden können den Shop durchstöbern, nach Branchen filtern oder gezielt Händler suchen. 
+## Summary
+The shop frontend. All merchants within a local authority (e.g. merchants of Steinfurt) can be found here.
+Customers can browse the shop, filter by industry or search for stores directly.
 
-Es sind unterschiedliche Iterationen vorgesehen - einerseits um ein "MLP" zu definieren, andererseits auch, um unterschiedliche Händler-Zielgruppen anzusprechen. Nicht jeder Händler möchte / kann direkt voll in den E-Commerce einsteigen.
+We plan to have multiple iterations on these. First of all to have a little "MVP" - but also to have solutions of different complexity for our merchants. Not all merchants will have a sophisticated digital strategy - some might barely have E-Mail.
 
-## Anforderungen
+## Requirements (in translation)
 
 ### Branchenkatalog (Iteration I)	
 In Iteration 1 werden können alle registrierten Händler durchstöbert werden. Diese hinterlegen Kontaktdaten, über die die Händler erreicht werden können. Insofern Produkte hinterlegt sind, können diese betrachtet aber nicht gekauft werden ("Schaufenster").
