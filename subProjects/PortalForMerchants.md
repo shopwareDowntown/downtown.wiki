@@ -63,3 +63,5 @@ I as a merchant want to upload a very simple CSV format, in order to create a la
 #### Products via App
 See [Smartphone App or PWA](/subProjects/app.md)
 
+[Team Discussion Notes #1](https://github.com/shopware/portal/wiki/Team-Discussion-Notes)
+
