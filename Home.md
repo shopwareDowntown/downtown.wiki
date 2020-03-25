@@ -25,7 +25,7 @@ Another, non-software component would be the hosting
 - Onboarding of merchants within a local authority
     - Goal: Merchant can login, maintain his/her profile and add products
 - [Details: Portal For Merchants](PortalForMerchants)
-- [Projekt in Github](https://github.com/shopware/portal/projects/1)
+- [Projekt in Github](https://github.com/shopware/portal/projects/11)
 - [Slack Channel](https://shopware-covid19.slack.com/archives/C010Q4Q4TLL)
 
 ### Portal for buyers
@@ -33,7 +33,7 @@ Another, non-software component would be the hosting
 - Each local authority could be implemented using SalesChannel
 - A buyer can see merchant's profiles and products of merchants
 - [Details: Portal for Buyers](PortalForBuyers)
-- [Projekt in Github](https://github.com/shopware/portal/projects/5)
+- [Projekt in Github](https://github.com/shopware/portal/projects/12)
 - [Slack Channel](https://shopware-covid19.slack.com/archives/C010D4BQ067)
 
 ### Hosting
