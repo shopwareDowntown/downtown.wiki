@@ -4,24 +4,24 @@
 The shop frontend. All merchants within a local authority (e.g. merchants of Steinfurt) can be found here.
 Customers can browse the shop, filter by industry or search for stores directly.
 
-We plan to have multiple iterations on these. First of all to have a little "MVP" - but also to have solutions of different complexity for our merchants. Not all merchants will have a sophisticated digital strategy - some might barely have E-Mail.
+We plan to have multiple iterations on these. First of all to have a little "MVP" - but also to have solutions of different complexity for our merchants. Not all merchants will have a sophisticated digital strategy - some might barely have E-mailed.
 
 ## Requirements (in translation)
 
-### Branchenkatalog (Iteration I)	
-In Iteration 1 werden können alle registrierten Händler durchstöbert werden. Diese hinterlegen Kontaktdaten, über die die Händler erreicht werden können. Insofern Produkte hinterlegt sind, können diese betrachtet aber nicht gekauft werden ("Schaufenster").
+### Catalog (Iteration I)	
+In the 1st iteration, all listed merchants have the possibility to give access to all products and services they provide. The detail view of a merchant displays the available contact details so people can get in contact with them. If products are available, they are listed but not available for purchase in this iteration („window shop").
 
-#### Lifestyle vs Tagesbedarf werden auf oberster Kategorie-Ebene unterschieden
-Ich als Kunde kann den Shop durchstöbern und dabei auf Dinge des täglichen Lebens (Essen, Trinken etc) oder Lifestyle-Artikel (Fernseher, Wifi Repeater etc) filtern / einschränken. 
+#### Basic vs lifestyle items
+As a consumer, I can browse through the shop and filter the shown products and services by basics (food, drinks, etc) or more lifestyle items (TV, Wifi repeater, etc). 
 
-#### Branchen	
-Ich als Kunde kann über eine Kategorisierung gezielt alle Einzelhändler in einem bestimmten Branchenbereich anzeigen, bspw. "Gartenbedarf"
+#### Industries	
+As a consumer, I can view all retailers in a specific industry field by using a category, e.g. "gardening supplies".
 
-#### Händler-Ansicht	
-Ich als Kunde über die Kategorisierung zu einer Ansicht eines Händlers in einer bestimmten Branche gelangen, bspw. "Garten & Holz Winkelmöller". Dort finde ich relevante Informationen zu Öffnungszeiten, Adresse, Versand- und Lieferbedingungen etc. Ich erfahre, ob ich via Mail, Telefon oder Formular Kontakt aufnehmen kann / muss.	
+#### Merchant details
+As a consumer, I can access the merchant's details through the industry category, e.g. "best gardening supply company". There I will find relevant information about opening hours, address, shipping and delivery conditions, etc. I will be told whether I can / must contact the merchant by e-mail, phone or form.	 
 
-#### Produkte in der Händler-Ansicht	
-Ich als Kunde kann in der Händleransicht einzelne Produkte des Händlers sehen. Zu den Produkten werden mir relevante Infos wie Preis, Beschreibung, Bild angezeigt (wenn verfügbar)
+#### Products and services 	
+As a consumer, I can view a list of all products and services provided by the merchant in his detail view. I can access all relevant information regarding the products like price, description, and images (if available). 
 
 ### Shopping List (Iteration II)	
 
