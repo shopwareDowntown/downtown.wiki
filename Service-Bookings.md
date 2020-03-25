@@ -45,7 +45,7 @@ The merchant portal is based on Shopware 6, therefore we're providing a Shopware
         - Price
     - Types
          - Webinar
-             - Max amount of attendees (Zoom for example has a limit of 100 attendees)
+             - (Iteration II) Max amount of attendees (Zoom for example has a limit of 100 attendees)
 
 ### Future iterations of the project
 The future iterations of the project are based on the iteration III (checkout process) of the main project "portal": 
@@ -55,3 +55,13 @@ The future iterations of the project are based on the iteration III (checkout pr
 - Recurring appointments for Webinars
     - Selecting of certain days of the week as well as start and end times which get generated and provided using the Storefront API
 - Generation of the meeting / webinar link using the Zoom API
+
+## Teams
+
+-  Backend -> Repo auf "shopwareLabs"
+    - Martina
+    - Sebastian
+    - Krispin
+- Frontend -> Repo auf "shopwareLabs"
+    - Markus
+    - Stephan
