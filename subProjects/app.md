@@ -1,5 +1,4 @@
-# Smartphone App oder PWA zum schnellen Artikel einstellen
+# Smartphone App or PWA in order to create products
 
-Eine App entwickeln mit der lokale Händler mit dem Smartphone ein Foto knipsen, einen Namen des Artikels und einen Preis angeben können (+ allernotwendigste weitere Informationen, k.a. welche das noch sind) und den Artikel dann direkt in einem simplen SW6 Store Online gestellt wird.
+A simple app that can be connected to the platform and allows the merchant to add products with a few clicks. In the future, it might make sense for the merchant to be able to view and manage incoming orders/bookings via the app.
 
-→ -Hier würden wir vorschlagen, dass wir das als Sub-Projekt der Portal-Lösung sehen und es den Anbietern möglich machen einfach Ihre Dienstleistungen / Produkte dort anzulegen etc. 
