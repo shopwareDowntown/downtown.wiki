@@ -7,6 +7,16 @@ Customers can browse the shop, filter by industry or search for stores directly.
 We plan to have multiple iterations on these. First of all to have a little "MVP" - but also to have solutions of different complexity for our merchants. Not all merchants will have a sophisticated digital strategy - some might barely have E-mailed.
 
 ## Requirements
+### Organization 
+
+#### Sales channels
+All organizations will be handled as one sales channels, accessible through a dedicated (sub-)domain.
+
+#### Custom domains
+As an organization, I can use a custom domain for my portal.
+
+#### Custom theme	
+As an organization, I can define a custom branding (e.g. logos, colors, fonts) for my portal.
 
 ### Catalog (Iteration I)	
 In the 1st iteration, all listed merchants have the possibility to give access to all products and services they provide. The detail view of a merchant displays the available contact details so people can get in contact with them. If products are available, they are listed but not available for purchase in this iteration („window shop").
@@ -35,14 +45,3 @@ As a consumer, I send an order with a list of selected items to the merchant. Th
 
 #### Checkout	
 As a consumer, I can place a real order in a merchants shop. All workflows like payment and shipping are handled by the portal. 
-
-### Organization 
-
-#### Sales channels
-All organizations will be handled as one sales channels, accessible through a dedicated (sub-)domain.
-
-#### Custom domains
-As an organization, I can use a custom domain for my portal.
-
-#### Custom theme	
-As an organization, I can define a custom branding (e.g. logos, colors, fonts) for my portal.
