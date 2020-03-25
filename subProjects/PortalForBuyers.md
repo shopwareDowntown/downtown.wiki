@@ -39,7 +39,7 @@ As a consumer, I can place a real order in a merchants shop. All workflows like 
 ### Organization 
 
 #### Sales channels
-All organizations will be handled within one sales channel, accessible through a dedicated (sub-)domain.
+All organizations will be handled as one sales channels, accessible through a dedicated (sub-)domain.
 
 #### Custom domains
 As an organization, I can use a custom domain for my portal.
