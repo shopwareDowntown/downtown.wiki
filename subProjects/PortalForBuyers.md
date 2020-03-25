@@ -10,7 +10,7 @@ We plan to have multiple iterations on these. First of all to have a little "MVP
 ### Organization 
 
 #### Sales channels
-All organizations will be handled as one sales channels, accessible through a dedicated (sub-)domain.
+Every organization will be handled as an own sales channel, accessible through a dedicated (sub-)domain.
 
 #### Custom domains
 As an organization, I can use a custom domain for my portal.
@@ -39,7 +39,7 @@ As a consumer, I can view a list of all products and services provided by the me
 As a consumer, I can add items to my shopping cart or save them for later.
 
 #### Order item
-As a consumer, I send an order with a list of selected items to the merchant. The merchant will receive this information through an e-mail for example. What we want to archive in this iteration is not really what we usually call an order - it's more a request and all payment related stuff are handed over to the merchant.
+As a consumer, I send an order with a list of selected items to the merchant. The merchant will receive this information through an e-mail for example. What we want to archive in this iteration is not really what we usually call an order - it's more a request and all payment related stuff is handed over to the merchant.
 
 ### Checkout (Iteration III)	
 
