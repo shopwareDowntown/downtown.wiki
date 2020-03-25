@@ -1,69 +1,64 @@
 # Portal
-Mit dem Portal möchten wir Komunen/Gemeinden/Städte (nachfolgend "Organisationen") und Händler unterstützen. Wir möchten Ihnen eine Möglichkeit bieten, ihre Sichtbareit auch bei geschlossenen Läden zu erhalten und sie mit Käufern zusammen bringen.
+With our portal wie want to support local authorities and merchants. We want to connect merchants with closed stores to their customers. And we want to keep in mind, that not every merchant has a sophisticated digital strategy - or even a homepage.  
 
-## Eckpfeiler des Projekts
-- Organisationen können sich im Portal über ein Portal anmelden und werden kann von dem Betreiber des Portals (Shopware) angelegt. 
-- Händler können sich selbstständig registrieren und in einer Organisation anmelden
-- Händler können sich einloggen und Produkte/Dienstleistungen wie auch sich selbst beschreiben
-- Kunden können Händler der relevanten Organisation (zB der eigenen Stadt oder Komune) finden und kontaktieren
-- Das Projekt basiert zum Teil auf Shopware und ist als Shopware6-Plugin realisiert (Fokus: Darstellung für Kunden)
-- Zusätzlich existiert eine leichtgewichtigen Lösung "Mini-Admin" (Fokus: Administration durch Händler)
+## Corner stones of the project
+- Local authorities can register in our portal and get an own sub-portal 
+- Within each local authorities's sub-portal merchants can register
+- Merchants can create a profile, describe their store and their offerings
+- Customers can find merchants within a local authorities portal
+- In additional iterations we can add e-commerce functionality
+- The project is devided in two main components
+    - The customer facing site is based on Shopware 
+    - The merchant / local authority facing site communicates via APIs to Shopware
 
 ## Project Overview
+The project is devided in two main components
+    - The customer facing site is based on Shopware 
+    - The merchant / local authority facing site communicates via APIs to Shopware
+    
+Another, non-software component would be the hosting
 
-Das Projekt selbst besteht aus drei Hauptkomponenten, die mit Shopware geeignet verbunden werden:
-- Im Händler-Portal können sich Händler registrieren und Content einpflegen
-- Im Käufer-Portal wird der Content entsprechend für Käufer dargestellt
-Zusätzlich muss natürlich sichergestellt werden, dass alle Komponenten gehosted werden
-
-### Portal für Händler (Input)
-- Landing Page, auf der sich Organisationen für die Platform bewerben können (ggf. Umsetzbar in Hubspot)
-  - Ziel: eMail an Betreiber mit den Daten, sodass dieser die Organisation im Admin des Shops anlegen kann
-  - Eine Organisation wird jeweils mit einem SalesChannel in Shopware abgebildet
-- Registrierung eines Händlers an einer Organisation
-  - Auswahl der Organisation bereits bei Registrierung (tbd)
-  - Ziel: Login-Möglichkeit
-- Login in das Portal als Händler
-  - Definition des eigenen Profils inkl. Kontaktmöglichkeiten
-  - Definition von Produkten und Dienstleistungen
-- [Details im Wiki](Händlerportal)
+### Portal for merchants
+- Landing page, where local authorities can sign up to the portal. 
+    - Gloal: Mail to the provider of the portal (e.g. Shopware), so that the sub-portal for the local authority can be set up
+    - Each local authority could be a SalesChannel in Shopware
+- Onboarding of merchants within a local authority
+    - Goal: Merchant can login, maintain his/her profile and add products
+- [Details: Portal For Merchants](Portal For Merchants)
 - [Projekt in Github](https://github.com/shopware/portal/projects/1)
 
-### Portal für Käufer (Output)
-- Übergeordnete Seite mit allen Organisationen (ggf. mit PLZ-Suche)
-- Darstellen einer Organisation als Sales-Channel
-- Darstellung des Händlerprofils und der Produkte
-- [Details im Wiki](Käuferportal)
+### Portal for buyers
+- A buyer can browse all offerings within a local authority
+- Each local authority could be implemented using SalesChannel
+- A buyer can see merchant's profiles and products of merchants
+- [Details: Portal for Buyers](Portal for Buyers)
 - [Projekt in Github](https://github.com/shopware/portal/projects/5)
 
-### Betrieb
-- Die Platform muss geeignet gehostet und betrieben werden
-- [Details im Wiki](Operations)
+### Hosting
+- The Hosting of the portal
+- [Details: Hosting](Hosting)
 - [Projekt in Github](https://github.com/shopware/portal/projects/8)
 
 # Side-Projects
-
-Neben den Hauptprojekten gibt es weitere Side-Projects, die die Lösung beispielsweise komfortabler machen.
+In addition to the main project there are additional side projects, which will add more details, comfort and functionality to our solution
 
 ## App
-- Eigenständige App für Händler zur schnellen Produkt-Einpflege
-- Login als Händer
-- Neue Produkte anlegen (ggf. inkl. Nutzung der Kamera)
-- [Details im Wiki](app)
+- App or PWA which will allow merchants to easily make a photo of their products, describe them and upload it to the platform
+- [Details: App](App)
 - [Projekt in Github](https://github.com/shopware/portal/projects/7)
 
 ## Delivery
-- Organisation der Lieferkette
-- [Details im Wiki](localDelivery)
+- Creative ways of shipping products to the customer
+- [Details: Local Delivery](localDelivery)
 - [Projekt in Github](https://github.com/shopware/portal/projects/4)
 
 ## Service Bookings
-- Händler können Service (Beratungen/Webinare) online anbieten
-- [Details im Wiki](serviceBookings)
+- Allow merchants to advertise their services, e.g. webinar
+- [Details: Service Bookings](serviceBookings)
 - [Projekt in Github](https://github.com/shopware/portal/projects/9)
 
 ## Voucher Funding
-- Möglichkeit der Bestellung von Gutscheinen bei Händlern
-- Ggf. Möglichkeit der Spende
-- [Details im Wiki](voucherFunding)
+- Allow customers to purchase vouchers and redeem them later at the merchant
+- Perhaps connect with donations
+- [Details: Voucher Funding](voucherFunding)
 - [Projekt in Github](https://github.com/shopware/portal/projects/2)
