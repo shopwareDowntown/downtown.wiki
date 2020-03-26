@@ -10,3 +10,32 @@
 * Merchant Login like Login for Saleschannels see public documentation
 
 Next meeting: 2:00 pm german time
+
+# Checkout Meeting
+## Participants
+* Maike
+* Dennis
+* Josch
+* Aaron
+* Soner
+* Daniel
+
+## Background
+It was discussed earlier, to disable the Shopware checkout and use custom logic instead, e.g. sending mails etc.
+This, however, makes it hard to integrate other shippings or the voucher extension
+
+## Result
+### Shopware Checkout will be used for the buyer portal
+* Only products from the same merchant can be added to the cart
+* if a second merchant's products or vouchers are added to a cart with an existing product from another merchant, an exception / warning is given
+
+### Processing the checkout
+#### Products
+If products / services are in the cart, the only allowed payment is "Nachname"
+
+Shippings are all available shippings for the current saleschannel, e.g. "Student shipping" or "Flaschenpost"
+
+#### Vouchers
+* Vouchers cannot be mixed with products
+* Only vouchers for ONE merchant can be purchased
+* Vouchers can only be payed via PayPal
