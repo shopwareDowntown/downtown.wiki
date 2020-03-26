@@ -29,9 +29,9 @@ This, however, makes it hard to integrate other shippings or the voucher extensi
 * Only products from the same merchant can be added to the cart
 * if a second merchant's products or vouchers are added to a cart with an existing product from another merchant, an exception / warning is given
 
-### Processing the checkout
-#### Products
-If products / services are in the cart, the only allowed payment is "Nachname"
+#### Processing the checkout
+##### Products
+If products / services are in the cart, the only allowed payment is "cash on delivery" (can be defined with RuleBuilder)
 
 Shippings are all available shippings for the current saleschannel, e.g. "Student shipping" or "Flaschenpost"
 
@@ -39,3 +39,11 @@ Shippings are all available shippings for the current saleschannel, e.g. "Studen
 * Vouchers cannot be mixed with products
 * Only vouchers for ONE merchant can be purchased
 * Vouchers can only be payed via PayPal
+
+### Merchant Portal
+A merchant can define, with which of the available shippings he wants to cooperate.
+
+### All shippings we currently now of
+* Delivery Boy/Girl (Maike)
+* "I take care of it by myself"
+* Local cooperations (...)
