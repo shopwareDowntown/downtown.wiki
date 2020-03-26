@@ -37,5 +37,3 @@
 * Design Stuff: Aaron, Denise, Fabian, Annika und Marie
 
 
-# Third Meeting
-* Which product details need to be and can be sent to the sw6 portal. (Involve Soner, Jan and Sebastian Hölscher)
