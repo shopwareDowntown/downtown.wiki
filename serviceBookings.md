@@ -57,10 +57,11 @@ The future iterations of the project are based on the iteration III (checkout pr
 
 ## Teams
 
--  Backend -> Repo auf "shopwareLabs"
+-  Backend
     - Martina
-    - **Sebastian**
+    - **Sebastian F.**
+    - Sebastian S.
     - Krispin
-- Frontend -> Repo auf "shopwareLabs"
+- Frontend
     - Markus
     - **Stephan**
