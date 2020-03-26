@@ -51,3 +51,12 @@ A merchant can define, with which of the available shippings he wants to coopera
 ## Follow ups
 * Josch will talk to the voucher team
 * Maike will talk to the merchant team (Buyers will use Checkout, Default shippings will be used)
+
+# Fourth Meeting
+* Login like customer login -> merchant login coming
+* We need to discuss how we continue with products and pictures
+* Registration of merchants is by pascal
+* Talk to Soner in terms of sw6 hosting
+* Navigation bar or not will be decided by designers
+* Clarity-Design has been changed to shopware styles -> Arnold starts to implement it
+
