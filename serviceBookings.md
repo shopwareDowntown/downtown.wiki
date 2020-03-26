@@ -4,7 +4,6 @@ Not all suppliers necessarily sell physical goods or products and therefore ther
 
 
 ## Requirements - Buyers portal
-**The buyers portal is a standalone website**
 
 The following information should be displayed on the different pages:
 
