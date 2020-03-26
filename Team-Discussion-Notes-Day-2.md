@@ -47,3 +47,7 @@ A merchant can define, with which of the available shippings he wants to coopera
 * Delivery Boy/Girl (Maike)
 * "I take care of it by myself"
 * Local cooperations (...)
+
+## Follow ups
+* Josch will talk to the voucher team
+* Maike will talk to the merchant team (Buyers will use Checkout, Default shippings will be used)
