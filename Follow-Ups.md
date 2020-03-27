@@ -18,5 +18,5 @@
 * [Link to Github Repo](...)
 * [Link to Github Issues](...)
 ## Service Booking
-* [Link to Github Repo](...)
-* [Link to Github Issues](...)
+* [Link to Github Repo](https://github.com/shopwarelabs/service-booking-plugin)
+* [Link to Github Issues](https://github.com/shopwareLabs/service-booking-plugin/projects/1)
