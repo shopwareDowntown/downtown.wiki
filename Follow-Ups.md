@@ -9,8 +9,8 @@
 * [Link to Github Repo](...)
 * [Link to Github Issues](...)
 ## Delivery
-* [Link to Github Repo](...)
-* [Link to Github Issues](...)
+* [Link to Github Repo](https://github.com/shopware/portal/tree/master/src/LocalDelivery)
+* [Link to Github Issues](https://github.com/shopware/portal/issues?q=is%3Aopen+is%3Aissue+project%3Ashopware%2Fportal%2F4)
 ## Hosting (if applicable)
 * [Link to Github Repo](...)
 * [Link to Github Issues](...)
