@@ -163,7 +163,9 @@ POST `/merchant-api/v{version}/products`
 
 productType has to be "prodcut", "service", "voucher"
 
-Image can be send as `media` wifth multipart form.
+Image can be send as `media[]` with multipart form.
+Yes, this has to be an array!
+The first submitted media will always be the cover.
 
 ## Product Update
 
@@ -174,7 +176,8 @@ Required Headers:
 POST `/merchant-api/v{version}/products/{id}`
 
 ### Request
-Same as above
+Same as above.
+Note: Previously set medias are _replaced!_
 
 ## Product Delete
 
