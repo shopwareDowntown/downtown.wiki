@@ -157,9 +157,11 @@ POST `/merchant-api/v{version}/products`
 	"stock": 0,
 	"tax": "7",
 	"description": "Test"
-        "productType": "something"
+        "productType": "product"
 }
 ```
+
+productType has to be "prodcut", "service", "voucher"
 
 Image can be send as `media` wifth multipart form.
 
