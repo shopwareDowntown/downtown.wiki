@@ -139,6 +139,8 @@ Required Headers:
 
 GET `/merchant-api/v{version}/products`
 
+You can apply query parameters like `limit` or `offset`.
+The `total` value is always ignoring the `limit`.
 
 ## Product Create
 
@@ -157,7 +159,8 @@ POST `/merchant-api/v{version}/products`
 	"stock": 0,
 	"tax": "7",
 	"description": "Test",
-        "productType": "product"
+        "productType": "product",
+        "active": 1
 }
 ```
 
