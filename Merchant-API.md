@@ -156,7 +156,7 @@ POST `/merchant-api/v{version}/products`
 	"price": "5",
 	"stock": 0,
 	"tax": "7",
-	"description": "Test"
+	"description": "Test",
         "productType": "product"
 }
 ```
