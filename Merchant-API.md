@@ -161,7 +161,7 @@ POST `/merchant-api/v{version}/products`
 }
 ```
 
-productType has to be "prodcut", "service", "voucher"
+productType has to be "product", "service", "voucher"
 
 Image can be send as `media[]` with multipart form.
 Yes, this has to be an array!
