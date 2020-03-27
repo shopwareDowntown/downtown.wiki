@@ -177,7 +177,7 @@ POST `/merchant-api/v{version}/products/{id}`
 
 ### Request
 Same as above.
-Note: Previously set medias are _replaced!_
+Note: Previously set medias are **replaced**!
 
 ## Product Delete
 
