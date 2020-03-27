@@ -157,10 +157,11 @@ POST `/merchant-api/v{version}/products`
 	"stock": 0,
 	"tax": "7",
 	"description": "Test"
+        "productType": "something"
 }
 ```
 
-Image can be send as `media` with multipart form.
+Image can be send as `media` wifth multipart form.
 
 ## Product Update
 
