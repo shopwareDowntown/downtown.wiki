@@ -47,6 +47,29 @@ POST `/merchant-api/v1/register`
 
 Success, need to confirm double optin mail to login
 
+## Reset Password
+POST `/merchant-api/v1/reset-password`
+
+### Request
+
+```json
+{
+	"email": "foo@test.de"
+}
+```
+
+## Reset Passwword Confirm
+POST `/merchant-api/v1/reset-password-confirm`
+
+### Request
+
+```json
+{
+	"token": "TOKEN FROM MAIL",
+        "newPassword": "new password"
+}
+```
+
 ## Industries API
 
 Requires sw-access-key and sw-context-token from login
