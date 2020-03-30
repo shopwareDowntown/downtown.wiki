@@ -1,7 +1,8 @@
 // Portal platform side-project
 # Description
 Customers can support their local retailers by buying vouchers from them now and redeeming them at a later point in time. This form of support should be made available depending on whether a vendor offers products or services on the portal. If necessary, Shopware could provide support for process-related topics occurring at this stage.
-* **Plugin Repository**: coming soon
+* **Plugin Repository**: [https://github.com/shopware/portal/wiki/Merchant-API](https://github.com/shopware/portal/wiki/Merchant-API)
+* **API docs**: [https://github.com/sw-tgs/SwagVoucherFunding/wiki/Voucher-Funding-API](https://github.com/sw-tgs/SwagVoucherFunding/wiki/Voucher-Funding-API)
 ## Requirements for the Buyers Portal
 The following information should be displayed on the different page types:
 * Listing
