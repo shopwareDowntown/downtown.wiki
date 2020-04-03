@@ -212,3 +212,27 @@ Required Headers:
 `sw-context-token` (Token from Login)
 
 DELETE `/merchant-api/v{version}/products`
+
+## Orders List
+
+Required Headers:
+`sw-access-key` (Access Key FROM authorities CALL)
+`sw-context-token` (Token from Login)
+
+GET `/merchant-api/v{version}/orders`
+
+## Orders Detail
+
+Required Headers:
+`sw-access-key` (Access Key FROM authorities CALL)
+`sw-context-token` (Token from Login)
+
+GET `/merchant-api/v{version}/order/{orderId}`
+
+## Order Finish
+
+Required Headers:
+`sw-access-key` (Access Key FROM authorities CALL)
+`sw-context-token` (Token from Login)
+
+PATCH `/merchant-api/v{version}/order/{orderId}/done`
