@@ -234,7 +234,7 @@ GET `/merchant-api/v{version}/order/{orderId}`
 ## Order Finish
 
 Required Headers:
-`sw-access-key` (Access Key FROM authorities CALL)
-`sw-context-token` (Token from Login)
+- `sw-access-key` (Access Key FROM authorities CALL)
+- `sw-context-token` (Token from Login)
 
 PATCH `/merchant-api/v{version}/order/{orderId}/done`
