@@ -223,6 +223,15 @@ Required Headers:
 
 GET `/merchant-api/v{version}/orders`
 
+### Request
+```json
+{
+    "limit": 2,
+    "offset": 1,
+    "state": "completed" // open, completed
+}
+```
+
 ## Orders Detail
 
 Required Headers:
