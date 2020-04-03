@@ -8,7 +8,7 @@ GET `/merchant-api/v1/authorities`
 ## Login
 
 Required Headers:
-`sw-access-key` (Access Key FROM authorities CALL)
+- `sw-access-key` (Access Key FROM authorities CALL)
 
 POST `/sales-channel-api/v1/customer/login`
 
@@ -157,8 +157,8 @@ Requires `sw-access-key` and `sw-context-token` from login
 ## Product List
 
 Required Headers:
-`sw-access-key` (Access Key FROM authorities CALL)
-`sw-context-token` (Token from Login)
+- `sw-access-key` (Access Key FROM authorities CALL)
+- `sw-context-token` (Token from Login)
 
 GET `/merchant-api/v{version}/products`
 
@@ -168,8 +168,8 @@ The `total` value is always ignoring the `limit`.
 ## Product Create
 
 Required Headers:
-`sw-access-key` (Access Key FROM authorities CALL)
-`sw-context-token` (Token from Login)
+- `sw-access-key` (Access Key FROM authorities CALL)
+- `sw-context-token` (Token from Login)
 
 POST `/merchant-api/v{version}/products`
 
@@ -196,8 +196,8 @@ The first submitted media will always be the cover.
 ## Product Update
 
 Required Headers:
-`sw-access-key` (Access Key FROM authorities CALL)
-`sw-context-token` (Token from Login)
+- `sw-access-key` (Access Key FROM authorities CALL)
+- `sw-context-token` (Token from Login)
 
 POST `/merchant-api/v{version}/products/{id}`
 
@@ -208,8 +208,8 @@ Note: Previously set medias are **replaced**!
 ## Product Delete
 
 Required Headers:
-`sw-access-key` (Access Key FROM authorities CALL)
-`sw-context-token` (Token from Login)
+- `sw-access-key` (Access Key FROM authorities CALL)
+- `sw-context-token` (Token from Login)
 
 DELETE `/merchant-api/v{version}/products`
 
@@ -218,16 +218,16 @@ DELETE `/merchant-api/v{version}/products`
 ## Orders List
 
 Required Headers:
-`sw-access-key` (Access Key FROM authorities CALL)
-`sw-context-token` (Token from Login)
+- `sw-access-key` (Access Key FROM authorities CALL)
+- `sw-context-token` (Token from Login)
 
 GET `/merchant-api/v{version}/orders`
 
 ## Orders Detail
 
 Required Headers:
-`sw-access-key` (Access Key FROM authorities CALL)
-`sw-context-token` (Token from Login)
+- `sw-access-key` (Access Key FROM authorities CALL)
+- `sw-context-token` (Token from Login)
 
 GET `/merchant-api/v{version}/order/{orderId}`
 
