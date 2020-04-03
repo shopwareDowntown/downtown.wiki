@@ -213,6 +213,8 @@ Required Headers:
 
 DELETE `/merchant-api/v{version}/products`
 
+# Orders-API
+
 ## Orders List
 
 Required Headers:
