@@ -1,21 +1,21 @@
-// Portal platform side-project
 # Description
-Customers can support their local retailers by buying vouchers from them now and redeeming them at a later point in time. This form of support should be made available depending on whether a vendor offers products or services on the portal. If necessary, Shopware could provide support for process-related topics occurring at this stage.
-* **Plugin Repository**: [https://github.com/sw-tgs/SwagVoucherFunding](https://github.com/shopware/portal/wiki/Merchant-API)
-* **API docs**: [https://github.com/sw-tgs/SwagVoucherFunding/wiki/Voucher-Funding-API](https://github.com/sw-tgs/SwagVoucherFunding/wiki/Voucher-Funding-API)
+Customers can support their local retailers by buying vouchers from them now and redeeming them at a later point in time. The voucher code will be generated on demand and the buyer as well es the merchant will be informed via email, also including the voucher as a PDF file. Later on the voucher code can be validated and also redeemed/invalidated to avoid multiple usage. The plugin also provides a list of all previously sold vouchers.
+
+**Plugin Repository**: [https://github.com/sw-tgs/SwagVoucherFunding](https://github.com/shopware/portal/wiki/Merchant-API)
+
 ## Requirements for the Buyers Portal
-The following information should be displayed on the different page types:
-* Listing
- * Voucher product
-* Product detail
- * Voucher details
- * Add to basket button
-* user account
- * show vouchers within the order history (including status, value, code and seller)
+* As a customer, I want to receive an error message when I try to put vouchers into the basket together with other products
+* As a customer, I want to be able to purchase a voucher
+* As a customer, I want to receive an additional email with the vouchers as a PDF
 ## Requirements for Merchant Portal and App
-For the merchant portal we are going to provide some information via Storefront API (e.g. REST API)
-* enable vouchers
-* get a list of all sold vouchers
-* check if voucher is valid
-* get voucher information
-* invalidate voucher code
+* As a merchant, I want to receive an additional email with the vouchers as a PDF
+* As a merchant, I want to have a list of all vouchers sold
+* As a merchant, I want to check the status of a voucher code
+* As a merchant, I want to redeem / invalidate a voucher
+## API
+By using the API endpoints it is possible to 
+* Get a list of all sold vouchers
+* Get the status of a voucher
+* Redeem a voucher
+
+**API docs**: [https://github.com/sw-tgs/SwagVoucherFunding/wiki/Voucher-Funding-API](https://github.com/sw-tgs/SwagVoucherFunding/wiki/Voucher-Funding-API)
