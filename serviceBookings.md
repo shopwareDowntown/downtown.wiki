@@ -2,7 +2,7 @@
 
 Not all suppliers necessarily sell physical goods or products and therefore there should be the possibility to offer other services (e.g. time-based). The goal is to enable customers to book these services (both paid and free of charge) via this platform and to enable the suppliers to manage these bookings.
 
-The general idea behind the service booking project is to enable merchants an easy-to-use way to a wide variety of services. Services can range from installation services for your new laundry machine, webinars or giving your next potenical customer a remote buying advice.
+The general idea behind the service booking project is to enable merchants an easy-to-use way to a wide variety of services. Services can range from installation services for your new laundry machine, webinars or giving your next potential customer a remote buying advice.
 
 * **Plugin Repository**: https://github.com/shopwareLabs/service-booking-plugin
 
